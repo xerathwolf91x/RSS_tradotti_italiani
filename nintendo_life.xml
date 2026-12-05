@@ -5,7 +5,7 @@
 		<description />
 		<language>en</language>
 		<copyright>(c) 2026 Hookshot Media</copyright>
-		<lastBuildDate>Sat, 05 Dec 2026 05:20:02 GMT</lastBuildDate>
+		<lastBuildDate>Sat, 05 Dec 2026 14:55:03 GMT</lastBuildDate>
 		<docs>https://www.nintendolife.com/feeds</docs>
 		<generator>dgpCMS/1.0 https://hookshot.media</generator>
 		<webMaster>help@nintendolife.com (Nintendo Life)</webMaster>
@@ -18,6 +18,24 @@
 			<height>128</height>
 		</image>
 		<ns0:link href="https://www.nintendolife.com/feeds/news" rel="self" type="application/rss+xml" />
+		<item>
+			<pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
+			<title>Talking Point: What Are You Playing This Weekend? (5th December)</title>
+			<description><p>Train is beauty.As one Daniel Craig once so exhaustedly said, "Ladies and gentlemen, the weekend".It was a rather busy one in Nintendo Land this week, as we rejoiced at hearing Kirby and the World Beyond's release date, got excited over its new set of tie-in Joy-Con, and then felt thoroughly disappointed to learn that it would all be coming out on a Game-Key Card.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december' target='_blank' rel='noopener'>https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-210058</guid>
+			<link>https://www.nintendolife.com/features/talking-point-what-are-you-playing-this-weekend-5th-december</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/c05864c773e5e/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/c05864c773e5e/large.jpg" medium="image" type="image/jpeg" />
+		</item>
+		<item>
+			<pubDate>Sat, 05 Dec 2026 06:05:00 GMT</pubDate>
+			<title>PSA: Power Rangers: Battle For The Grid Is Getting Delisted From The eShop Today</title>
+			<description><p>Its online services shut down later this month.After more than seven years of battles, the fighting game Power Rangers: Battle for the Grid is getting delisted from the Switch eShop and every other digital storefront today. The game's online services will also be shut down on 31st December 2026.In nWay's surprise announcement today, it noted how the timing of the game's removal "may vary per platform". This will also include the removal of "all of its DLC". When the game's online shut down follows later this month, it will include the discontinuation of ranked and casual matchmaking, online lobbies, crossplay, and leaderboards.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-210099</guid>
+			<link>https://www.nintendolife.com/news/2026/12/psa-power-rangers-battle-for-the-grid-is-getting-delisted-from-the-eshop-today</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/9de88e194254e/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/9de88e194254e/large.jpg" medium="image" type="image/jpeg" />
+		</item>
 		<item>
 			<pubDate>Sat, 05 Dec 2026 02:30:00 GMT</pubDate>
 			<title>Round Up: The First Impressions Of Xenoblade Chronicles 3 - Switch 2 Edition Are In</title>
@@ -179,24 +197,6 @@
 			<link>https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch</link>
 			<ns1:thumbnail url="https://images.nintendolife.com/40cf110dd49b5/small.jpg" />
 			<ns1:content url="https://images.nintendolife.com/40cf110dd49b5/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Thu, 03 Dec 2026 17:30:00 GMT</pubDate>
-			<title>Star Wars Zero Company Switch 2 Rating Surfaces In Taiwan</title>
-			<description><p>We'll be watching with great interest.Bit Reactor and Respawn Entertainment's Star Wars Zero Company was praised as one of the finest Star Wars games in years when it launched on other platforms earlier this year, and if the Taiwanese ratings board is to be believed, it might soon be heading to Switch 2, too (thanks, Nintendo Everything).The rating board website was updated yesterday (2nd December) with a new entry for the turn-based tactics game specifically on Switch 2. There's no release date attached to it yet, nor has EA made any official statement about a port, but hey, it's there!Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/star-wars-zero-company-switch-2-rating-surfaces-in-taiwan' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/star-wars-zero-company-switch-2-rating-surfaces-in-taiwan' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/star-wars-zero-company-switch-2-rating-surfaces-in-taiwan</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-210023</guid>
-			<link>https://www.nintendolife.com/news/2026/12/star-wars-zero-company-switch-2-rating-surfaces-in-taiwan</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/de998b6410a11/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/de998b6410a11/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Thu, 03 Dec 2026 16:45:00 GMT</pubDate>
-			<title>Video: Digital Foundry Delivers Its Tech Review For Rayman Legends Retold</title>
-			<description><p>Blurred lines.The tech boffins at Digital Foundry have delivered their review for Rayman Legends Retold, comparing performance across all available platforms.With Switch 2, there's really not a great deal to discuss beyond what we've already mentioned in our review. DF notes that the game manages to hit a mostly consistent 60fps target, with maybe a few single or double frame drops every now and then, mainly in the new 3D dragon levels.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/video-digital-foundry-delivers-its-tech-review-for-rayman-legends-retold' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/video-digital-foundry-delivers-its-tech-review-for-rayman-legends-retold' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/video-digital-foundry-delivers-its-tech-review-for-rayman-legends-retold</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-210024</guid>
-			<link>https://www.nintendolife.com/news/2026/12/video-digital-foundry-delivers-its-tech-review-for-rayman-legends-retold</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/37c1f4e02b064/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/37c1f4e02b064/large.jpg" medium="image" type="image/jpeg" />
 		</item>
 	</channel>
 </rss>
