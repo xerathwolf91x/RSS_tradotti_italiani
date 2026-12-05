@@ -5,7 +5,7 @@
 		<description />
 		<language>en</language>
 		<copyright>(c) 2026 Hookshot Media</copyright>
-		<lastBuildDate>Sat, 05 Dec 2026 14:55:03 GMT</lastBuildDate>
+		<lastBuildDate>Sat, 05 Dec 2026 23:35:01 GMT</lastBuildDate>
 		<docs>https://www.nintendolife.com/feeds</docs>
 		<generator>dgpCMS/1.0 https://hookshot.media</generator>
 		<webMaster>help@nintendolife.com (Nintendo Life)</webMaster>
@@ -18,6 +18,15 @@
 			<height>128</height>
 		</image>
 		<ns0:link href="https://www.nintendolife.com/feeds/news" rel="self" type="application/rss+xml" />
+		<item>
+			<pubDate>Sat, 05 Dec 2026 16:00:00 GMT</pubDate>
+			<title>Poll: A Question For Zelda: Ocarina Of Time Newbies Who Have Now Finished The Game</title>
+			<description><p>Did you realise?Today marks one month since the Ocarina remake arrived and took us back in time. Well, some of us, at least. For others, it's been an entirely new adventure. What an absolute treat!And it's to you new players that I'm directing this little question today - and only for those of you who have finished the game. Technically, you don't have to have beaten the final boss, but you'll need to have finished all the dungeons, collected the medallions, gone back to the Temple of Time, and met...someone.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game' target='_blank' rel='noopener'>https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-209807</guid>
+			<link>https://www.nintendolife.com/features/poll-a-question-for-zelda-ocarina-of-time-newbies-who-have-now-finished-the-game</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/f213a2101791a/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/f213a2101791a/large.jpg" medium="image" type="image/jpeg" />
+		</item>
 		<item>
 			<pubDate>Sat, 05 Dec 2026 10:00:00 GMT</pubDate>
 			<title>Talking Point: What Are You Playing This Weekend? (5th December)</title>
@@ -188,15 +197,6 @@
 			<link>https://www.nintendolife.com/news/2026/12/nightdives-next-remaster-is-the-iconic-xenomorph-fps-alien-trilogy</link>
 			<ns1:thumbnail url="https://images.nintendolife.com/f6c6b29d2fa1f/small.jpg" />
 			<ns1:content url="https://images.nintendolife.com/f6c6b29d2fa1f/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Thu, 03 Dec 2026 18:15:00 GMT</pubDate>
-			<title>Grave Seasons Physical Release Launches Alongside The Cutest, Roundest Merch</title>
-			<description><p>Chicken balls.The cosy horror farm sim, Grave Seasons, sure has felt like a long time coming, eh? It was delayed last month to its new 9th March 2027 release date, and now, iam8bit has left us wanting it even more with the announcement of its upcoming physical edition and tie-in merch.The Grave Seasons Switch 1 physical is now available to pre-order for $39.99, bundling in six character art cards for release on 14th May 2027. There's also an 'Exclusive Edition' on the iam8bit site that comes with a snazzy sleeve, too.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-210031</guid>
-			<link>https://www.nintendolife.com/news/2026/12/grave-seasons-physical-release-launches-alongside-the-cutest-roundest-merch</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/40cf110dd49b5/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/40cf110dd49b5/large.jpg" medium="image" type="image/jpeg" />
 		</item>
 	</channel>
 </rss>
