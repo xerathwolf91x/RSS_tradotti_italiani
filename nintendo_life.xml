@@ -5,7 +5,7 @@
 		<description />
 		<language>en</language>
 		<copyright>(c) 2026 Hookshot Media</copyright>
-		<lastBuildDate>Sun, 06 Dec 2026 23:44:59 GMT</lastBuildDate>
+		<lastBuildDate>Mon, 07 Dec 2026 05:20:01 GMT</lastBuildDate>
 		<docs>https://www.nintendolife.com/feeds</docs>
 		<generator>dgpCMS/1.0 https://hookshot.media</generator>
 		<webMaster>help@nintendolife.com (Nintendo Life)</webMaster>
@@ -18,6 +18,15 @@
 			<height>128</height>
 		</image>
 		<ns0:link href="https://www.nintendolife.com/feeds/news" rel="self" type="application/rss+xml" />
+		<item>
+			<pubDate>Mon, 07 Dec 2026 04:00:00 GMT</pubDate>
+			<title>Fire Emblem: Fortune's Weave Free Update (Version 1.2.0) And Expansion Pass 'Wave 2' DLC Out Next Week</title>
+			<description><p>Here's everything on the way.In October, Nintendo lifted the lid on an Expansion Pass for its new Switch 2 tactical RPG, Fire Emblem: Fortune's Weave.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-210116</guid>
+			<link>https://www.nintendolife.com/news/2026/12/fire-emblem-fortunes-weave-free-update-version-1-2-0-and-expansion-pass-wave-2-dlc-out-next-week</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/29ad6590a5050/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/29ad6590a5050/large.jpg" medium="image" type="image/jpeg" />
+		</item>
 		<item>
 			<pubDate>Sun, 06 Dec 2026 14:00:00 GMT</pubDate>
 			<title>Feature: The Proustian Pleasures Of Video Game Remakes</title>
@@ -188,15 +197,6 @@
 			<link>https://www.nintendolife.com/news/2026/12/new-octopath-traveler-0-update-adds-new-residents-and-more-here-are-the-full-patch-notes</link>
 			<ns1:thumbnail url="https://images.nintendolife.com/6fba00070dfef/small.jpg" />
 			<ns1:content url="https://images.nintendolife.com/6fba00070dfef/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Fri, 04 Dec 2026 06:25:00 GMT</pubDate>
-			<title>Metroid Ravenous Special Edition Gets Restocked In The US, And It's Already Sold Out</title>
-			<description><p>Have you been able to secure the Special Edition yet?Metroid Ravenous for the Switch 2 is almost here, and in the US this week, Nintendo surprised fans with a restock of the Special Edition. This version comes with a copy of the game, a SteelBook and amiibo figure for $119.99.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-210042</guid>
-			<link>https://www.nintendolife.com/news/2026/12/metroid-ravenous-special-edition-gets-restocked-in-the-us-and-its-already-sold-out</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/952145c5a1871/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/952145c5a1871/large.jpg" medium="image" type="image/jpeg" />
 		</item>
 	</channel>
 </rss>
