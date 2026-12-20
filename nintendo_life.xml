@@ -5,7 +5,7 @@
 		<description />
 		<language>en</language>
 		<copyright>(c) 2026 Hookshot Media</copyright>
-		<lastBuildDate>Sun, 20 Dec 2026 11:25:02 GMT</lastBuildDate>
+		<lastBuildDate>Sun, 20 Dec 2026 16:32:00 GMT</lastBuildDate>
 		<docs>https://www.nintendolife.com/feeds</docs>
 		<generator>dgpCMS/1.0 https://hookshot.media</generator>
 		<webMaster>help@nintendolife.com (Nintendo Life)</webMaster>
@@ -18,6 +18,15 @@
 			<height>128</height>
 		</image>
 		<ns0:link href="https://www.nintendolife.com/feeds/news" rel="self" type="application/rss+xml" />
+		<item>
+			<pubDate>Sun, 20 Dec 2026 16:00:00 GMT</pubDate>
+			<title>Opinion: 2026 Convinced Me, Real-Time Day &amp; Night Cycles Can Do One</title>
+			<description><p>Timey whiney.In an unlikely twist for me, I spent most of my Switch 2 time this year in life sims. It's a genre that I've never really been all that deep on in the past, but if any games were going to do it, a Pokémon-meets-Animal-Crossing mash-up and a sequel to one of my favourite 3DS titles feel like a fair shout.And so I found myself dedicating just about all of my time to Pokopia and Tomodachi Life: Living the Dream for a couple of months. I adore both of them, but my playtime produced a very specific bugbear that a lapsed life-sim fan like me had never thought about too deeply before: damn, real-time day/night cycles suck.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one' target='_blank' rel='noopener'>https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-210613</guid>
+			<link>https://www.nintendolife.com/features/opinion-2026-convinced-me-real-time-day-and-night-cycles-can-do-one</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/9e4416066b58b/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/9e4416066b58b/large.jpg" medium="image" type="image/jpeg" />
+		</item>
 		<item>
 			<pubDate>Sun, 20 Dec 2026 10:00:00 GMT</pubDate>
 			<title>Poll: Which Mega Man 5 Box Art Is The Best?</title>
@@ -188,15 +197,6 @@
 			<link>https://www.nintendolife.com/news/2026/12/injustice-3-first-broadcast-teased-for-january-2027</link>
 			<ns1:thumbnail url="https://images.nintendolife.com/e543e375c12ca/small.jpg" />
 			<ns1:content url="https://images.nintendolife.com/e543e375c12ca/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Fri, 18 Dec 2026 04:25:00 GMT</pubDate>
-			<title>Nintendo Music Update Adds Two Mario Picross Albums, Here's Every Song Included</title>
-			<description><p>"Chisel away at these songs".Nintendo Music has added a lot of albums in 2026, but it's not done just yet. Today the app has been updated with the soundtracks from Mario's Super Picross (SNES) and Mario's Picross (Game Boy).Both of these puzzle titles, developed by Ape and Jupiter, were released in 1995 and were composed by Toshiyuki Ueno. The SNES soundtrack comes loaded with 22 tracks and Game Boy album has 16 songs. Here's the rundown:Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-210776</guid>
-			<link>https://www.nintendolife.com/news/2026/12/nintendo-music-update-adds-two-mario-picross-albums-heres-every-song-included</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/5bad6c75786f6/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/5bad6c75786f6/large.jpg" medium="image" type="image/jpeg" />
 		</item>
 	</channel>
 </rss>
