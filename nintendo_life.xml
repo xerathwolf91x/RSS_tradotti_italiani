@@ -5,7 +5,7 @@
 		<description />
 		<language>en</language>
 		<copyright>(c) 2026 Hookshot Media</copyright>
-		<lastBuildDate>Fri, 25 Dec 2026 03:55:01 GMT</lastBuildDate>
+		<lastBuildDate>Fri, 25 Dec 2026 12:50:00 GMT</lastBuildDate>
 		<docs>https://www.nintendolife.com/feeds</docs>
 		<generator>dgpCMS/1.0 https://hookshot.media</generator>
 		<webMaster>help@nintendolife.com (Nintendo Life)</webMaster>
@@ -18,6 +18,24 @@
 			<height>128</height>
 		</image>
 		<ns0:link href="https://www.nintendolife.com/feeds/news" rel="self" type="application/rss+xml" />
+		<item>
+			<pubDate>Fri, 25 Dec 2026 11:00:00 GMT</pubDate>
+			<title>Mailbox: Key Card Clamour, Christmas Oomph &amp; Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition</title>
+			<description><p>Issue #43 - December 2026.Ho ho ho, welcome, one and all! Everyone here at Nintendo Life hopes you're having a wonderful day and spending the holiday with friends, family, and great video games.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-210488</guid>
+			<link>https://www.nintendolife.com/news/2026/12/mailbox-key-card-clamour-christmas-oomph-and-knuckles-chaotix-nintendo-life-letters-holiday-edition</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/51971274f0395/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/51971274f0395/large.jpg" medium="image" type="image/jpeg" />
+		</item>
+		<item>
+			<pubDate>Fri, 25 Dec 2026 09:00:00 GMT</pubDate>
+			<title>Editorial: Merry Christmas &amp; Happy Holidays To All You Lovely Nintendo Lifers</title>
+			<description><p>And otherwise, natch.Feliz Navidad do-do-do-do-do-doo, Feliz Navidad do-do-do-do-do-doo...Happy Christmas and Merry Holidays to one and all - but especially you right there reading this.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers' target='_blank' rel='noopener'>https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-210872</guid>
+			<link>https://www.nintendolife.com/features/editorial-merry-christmas-and-happy-holidays-to-all-you-lovely-nintendo-lifers</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/e4ec4885f4ecc/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/e4ec4885f4ecc/large.jpg" medium="image" type="image/jpeg" />
+		</item>
 		<item>
 			<pubDate>Thu, 24 Dec 2026 16:00:00 GMT</pubDate>
 			<title>Feature: The Dark Horse Of 2026 - How A Horror Farm Sim Became My GOTY</title>
@@ -179,24 +197,6 @@
 			<link>https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027</link>
 			<ns1:thumbnail url="https://images.nintendolife.com/56b6a0d028c10/small.jpg" />
 			<ns1:content url="https://images.nintendolife.com/56b6a0d028c10/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Wed, 23 Dec 2026 03:45:00 GMT</pubDate>
-			<title>Sonic Racing: CrossWorlds X Evangelion Year Two DLC Launches Next Month</title>
-			<description><p>"Drift through Tokyo-III".Sonic Racing: CrossWorlds is already looking ahead to the new year with the announcement it will be releasing the "Evangelion Pack" on 12th January 2027.Sega also shared a new trailer today, reconfirming the pack will arrive as part of as part of the paid "Year Two" DLC. It comes with Rei Ayanami and Asuka Shikinami Langley, a new track (Tokyo-III) and the ability to pilot new EVA Machines. Here's a look:Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-210940</guid>
-			<link>https://www.nintendolife.com/news/2026/12/sonic-racing-crossworlds-x-evangelion-year-two-dlc-launches-next-month</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/f653836494c83/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/f653836494c83/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Wed, 23 Dec 2026 02:05:00 GMT</pubDate>
-			<title>Nintendo Switch Sports Resort Update Out Now For Switch 2 (Version 1.1.1)</title>
-			<description><p>Multiple issues have been resolved.Nintendo Switch Sports Resort splashed onto the Switch 2 in October, and as ahead of the holiday celebrations, Nintendo has released a new game update.This bumps the title from Version 1.1.0 to Version 1.1.1 and addresses multiple issues across the title. This includes a fix for Tennis, some fixes for online matches, and also various "other" fixes tied to the gameplay, which should improve the overall experience.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-210939</guid>
-			<link>https://www.nintendolife.com/news/2026/12/nintendo-switch-sports-resort-update-out-now-for-switch-2-version-1-1-1</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/1c68552e6f941/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/1c68552e6f941/large.jpg" medium="image" type="image/jpeg" />
 		</item>
 	</channel>
 </rss>
