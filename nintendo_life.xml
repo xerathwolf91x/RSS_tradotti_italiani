@@ -5,7 +5,7 @@
 		<description />
 		<language>en</language>
 		<copyright>(c) 2026 Hookshot Media</copyright>
-		<lastBuildDate>Fri, 25 Dec 2026 12:50:00 GMT</lastBuildDate>
+		<lastBuildDate>Fri, 25 Dec 2026 22:15:00 GMT</lastBuildDate>
 		<docs>https://www.nintendolife.com/feeds</docs>
 		<generator>dgpCMS/1.0 https://hookshot.media</generator>
 		<webMaster>help@nintendolife.com (Nintendo Life)</webMaster>
@@ -18,6 +18,15 @@
 			<height>128</height>
 		</image>
 		<ns0:link href="https://www.nintendolife.com/feeds/news" rel="self" type="application/rss+xml" />
+		<item>
+			<pubDate>Fri, 25 Dec 2026 13:00:00 GMT</pubDate>
+			<title>Feature: Jingle All The Wii - Remembering The Year Santa Pulled Off The Impossible</title>
+			<description><p>A Christmas Miiracle.We've all seen that video of the excited child on Christmas morning opening a present and screaming, "It's a Nintendo 64!!!" For Christmas 2007, I had dreams of being the very same. The Nintendo Wii was the hot new toy on the block, and I wanted nothing more than to hit those screaming highs of Nice List ecstasy.The only issue was that, after a bumper launch year, every other child in the world was doing the same, and, as my poor Mum and Dad can attest, Father Christmas was having trouble managing the demand. The Wii was sold out everywhere, and regardless of how many children had it on their Christmas list, the elves couldn't work fast enough to make more.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible' target='_blank' rel='noopener'>https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-209288</guid>
+			<link>https://www.nintendolife.com/features/jingle-all-the-wii-remembering-the-year-santa-pulled-off-the-impossible</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/371fc8bfb6c13/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/371fc8bfb6c13/large.jpg" medium="image" type="image/jpeg" />
+		</item>
 		<item>
 			<pubDate>Fri, 25 Dec 2026 11:00:00 GMT</pubDate>
 			<title>Mailbox: Key Card Clamour, Christmas Oomph &amp; Knuckles (Chaotix) - Nintendo Life Letters, Holiday Edition</title>
@@ -188,15 +197,6 @@
 			<link>https://www.nintendolife.com/news/2026/12/story-of-seasons-grand-bazaar-sales-surpass-1-million</link>
 			<ns1:thumbnail url="https://images.nintendolife.com/d1abd0cb6afa4/small.jpg" />
 			<ns1:content url="https://images.nintendolife.com/d1abd0cb6afa4/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Wed, 23 Dec 2026 05:30:00 GMT</pubDate>
-			<title>Hollow Knight: Silksong's Second Free Expansion Teased, Arriving In 2027</title>
-			<description><p>"The sleeping blades have woken!".Team Cherry might have only just released the Sea of Sorrow DLC for Hollow Knight: Silksong, but it's not done just yet.It's today teased the game's second expansion 'Steelslayer', which will be arriving at some point in 2027. As noted in the video above, this DLC will be "free for all players". Here's a bit more about what you can expect from Team Cherry's official blog post:Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-210942</guid>
-			<link>https://www.nintendolife.com/news/2026/12/hollow-knight-silksongs-second-free-expansion-teased-arriving-in-2027</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/56b6a0d028c10/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/56b6a0d028c10/large.jpg" medium="image" type="image/jpeg" />
 		</item>
 	</channel>
 </rss>
