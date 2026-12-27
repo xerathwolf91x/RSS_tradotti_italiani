@@ -5,7 +5,7 @@
 		<description />
 		<language>en</language>
 		<copyright>(c) 2026 Hookshot Media</copyright>
-		<lastBuildDate>Sun, 27 Dec 2026 12:20:01 GMT</lastBuildDate>
+		<lastBuildDate>Sun, 27 Dec 2026 21:40:01 GMT</lastBuildDate>
 		<docs>https://www.nintendolife.com/feeds</docs>
 		<generator>dgpCMS/1.0 https://hookshot.media</generator>
 		<webMaster>help@nintendolife.com (Nintendo Life)</webMaster>
@@ -18,6 +18,24 @@
 			<height>128</height>
 		</image>
 		<ns0:link href="https://www.nintendolife.com/feeds/news" rel="self" type="application/rss+xml" />
+		<item>
+			<pubDate>Sun, 27 Dec 2026 16:00:00 GMT</pubDate>
+			<title>Feature: My Parents Bought An N64 To Stay Sane With A Nightmare Newborn (Me)</title>
+			<description><p>"We didn't play it for recreation, we played it as therapy".Over the holiday season, we're republishing some of the best articles from Nintendo Life writers and contributors from 2026. This article was originally published in June. Enjoy!The N64 is 30 years old! We're running a series of articles celebrating the 64-bit machine, its industry-shaping software, and its effect on a generation of gamers.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me' target='_blank' rel='noopener'>https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-200730</guid>
+			<link>https://www.nintendolife.com/features/my-parents-bought-an-n64-to-stay-sane-with-a-nightmare-newborn-me</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/40307013bd613/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/40307013bd613/large.jpg" medium="image" type="image/jpeg" />
+		</item>
+		<item>
+			<pubDate>Sun, 27 Dec 2026 14:00:00 GMT</pubDate>
+			<title>Opinion: 2026's Best Zelda Game Isn't Even A Zelda Game</title>
+			<description><p>Midna the Hollower.In 2026, we celebrated Zelda's 40th anniversary, and honestly, I expected Nintendo to make a bigger deal of it. Sure, we got a stand-alone Direct, the Ocarina of Time remake, the odd movie update and some neat merch, but let's not pretend that some virtual Nintendo Today cards are a worthy celebration of four decades of Nintendo's finest.And yet, we Zelda fans have been eating good this year. Not because Nintendo catered to us, but because an indie studio picked up the series' vibes and ran with it, making a game that is Zelda in all but name, a title that brought me closer to the series' roots for the first time in years. That's right, the best Zelda game of the year was Mina The Hollower.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game' target='_blank' rel='noopener'>https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-210687</guid>
+			<link>https://www.nintendolife.com/features/opinion-2026s-best-zelda-game-isnt-even-a-zelda-game</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/e283c9640eac4/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/e283c9640eac4/large.jpg" medium="image" type="image/jpeg" />
+		</item>
 		<item>
 			<pubDate>Sun, 27 Dec 2026 12:00:00 GMT</pubDate>
 			<title>Community: Which Switch 2 Games Are You Wishlisting For 2027?</title>
@@ -179,24 +197,6 @@
 			<link>https://www.nintendolife.com/features/the-dark-horse-of-2026-how-a-horror-farm-sim-became-my-goty</link>
 			<ns1:thumbnail url="https://images.nintendolife.com/42613948ad005/small.jpg" />
 			<ns1:content url="https://images.nintendolife.com/42613948ad005/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Thu, 24 Dec 2026 15:00:00 GMT</pubDate>
-			<title>Japanese Charts: Nintendo's Dominance Holds As The Year End Approaches</title>
-			<description><p>Rhythm Heaven Groove is back on top.Famitsu has published the latest boxed charts for Japan, and with Professor Layton and The New World of Steam sliding down the top ten, Rhythm Heaven Groove has returned to pole position.Not far behind, however, is Nintendo Switch Sports Resort which, much like the UK, will likely have long legs in the months ahead, gradually ticking up as more and more people adopt the Switch 2.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-211014</guid>
-			<link>https://www.nintendolife.com/news/2026/12/japanese-charts-nintendos-dominance-holds-as-the-year-end-approaches</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/d0d5f411c62a2/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/d0d5f411c62a2/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Thu, 24 Dec 2026 13:45:00 GMT</pubDate>
-			<title>New Tomb Raider Gameplay Gets Mixed Response, But It Looks Cool</title>
-			<description><p>Like the old days?A new gameplay video for Tomb Raider: Legacy of Atlantis has been getting mixed reception from viewers ahead of the game's expected release on 12th February 2027.Hosted by Game Informer, the gameplay showcases the game's Greece location, starting off with some typical Tomb Raider exploration with a sprinkling of combat towards the end. Viewers have been quick to point out some iffy animation and heavy motion blur, while our pals over at Push Square have highlighted the "braindead" enemy AI.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-211008</guid>
-			<link>https://www.nintendolife.com/news/2026/12/new-tomb-raider-gameplay-gets-mixed-response-but-it-looks-cool</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/e918631adbcdf/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/e918631adbcdf/large.jpg" medium="image" type="image/jpeg" />
 		</item>
 	</channel>
 </rss>
