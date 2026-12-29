@@ -5,7 +5,7 @@
 		<description />
 		<language>en</language>
 		<copyright>(c) 2026 Hookshot Media</copyright>
-		<lastBuildDate>Mon, 28 Dec 2026 15:10:00 GMT</lastBuildDate>
+		<lastBuildDate>Tue, 29 Dec 2026 01:20:00 GMT</lastBuildDate>
 		<docs>https://www.nintendolife.com/feeds</docs>
 		<generator>dgpCMS/1.0 https://hookshot.media</generator>
 		<webMaster>help@nintendolife.com (Nintendo Life)</webMaster>
@@ -18,6 +18,24 @@
 			<height>128</height>
 		</image>
 		<ns0:link href="https://www.nintendolife.com/feeds/news" rel="self" type="application/rss+xml" />
+		<item>
+			<pubDate>Tue, 29 Dec 2026 01:00:00 GMT</pubDate>
+			<title>Metroid Ravenous Switch 2 eShop Download Card Includes Lenticular Art</title>
+			<description><p>Here's a closer look.Ahead of the Metroid Ravenous Direct next week, a first look at the game's Switch 2 eShop download card has surfaced online.While a download card isn't always worth highlighting, this one is a little different to other cards you see in store as it includes lenticular art. As highlighted by 'Nintedeal' on social media, when you move the card, you'll be able to see two different versions of Samus.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-211050</guid>
+			<link>https://www.nintendolife.com/news/2026/12/metroid-ravenous-switch-2-eshop-download-card-includes-lenticular-art</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/fc378fc3e9eb7/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/fc378fc3e9eb7/large.jpg" medium="image" type="image/jpeg" />
+		</item>
+		<item>
+			<pubDate>Tue, 29 Dec 2026 00:00:00 GMT</pubDate>
+			<title>Slime Rancher 2 Launches For Switch 2 Early Next Month, Includes Nintendo-Exclusive In-Game Toy</title>
+			<description><p>It's almost slime time!Next month just got a little busier with Slime Rancher 2 now confirmed to be coming to the Switch 2 on 13th January 2027.This sequel, which was officially released on other platforms in 2025, previously popped up during the Indie World showcase in October. It's a farm life game where you'll continue the adventures of Beatrix LeBeau, explore Rainbow Island, discover new slimes, and "build, ranch &amp; farm" while unravelling the mysteries of this land filled with ancient technology.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy' target='_blank' rel='noopener'>https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy</a>.</small></p></description>
+			<guid isPermaLink="false">https://www.nintendolife.com/#article-211049</guid>
+			<link>https://www.nintendolife.com/news/2026/12/slime-rancher-2-launches-for-switch-2-early-next-month-includes-nintendo-exclusive-in-game-toy</link>
+			<ns1:thumbnail url="https://images.nintendolife.com/084a48a040fd7/small.jpg" />
+			<ns1:content url="https://images.nintendolife.com/084a48a040fd7/large.jpg" medium="image" type="image/jpeg" />
+		</item>
 		<item>
 			<pubDate>Mon, 28 Dec 2026 12:00:00 GMT</pubDate>
 			<title>Talking Point: Our 2027 Nintendo And Switch 2 Predictions</title>
@@ -179,24 +197,6 @@
 			<link>https://www.nintendolife.com/features/four-swords-four-nights-for-glory-finally-tackling-nintendos-wildest-zelda-adventure-as-intended</link>
 			<ns1:thumbnail url="https://images.nintendolife.com/e575c660934a3/small.jpg" />
 			<ns1:content url="https://images.nintendolife.com/e575c660934a3/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Sat, 26 Dec 2026 15:00:00 GMT</pubDate>
-			<title>Feature: Nintendo Life's Alternative Game Awards 2026</title>
-			<description><p>Odds and nods.It's time for Nintendo Life's round-up of scrappy, underdog awards for Switch video games of 2026.We've slimmed things down this year, so if you're stuffed to the brim with mince pies and assorted festive sweetmeats, allow this gentle stream of tongue-in-cheek acknowledgements to flow over your person on this crisp Boxing Day. Enjoy!Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026' target='_blank' rel='noopener'>https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-209923</guid>
-			<link>https://www.nintendolife.com/features/nintendo-lifes-alternative-game-awards-2026</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/5394b86b5c843/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/5394b86b5c843/large.jpg" medium="image" type="image/jpeg" />
-		</item>
-		<item>
-			<pubDate>Sat, 26 Dec 2026 14:35:00 GMT</pubDate>
-			<title>Guide: Pokémon Pokopia Delibird's Gift Swap Event Guide, From White &amp; Red Gift Boxes To New Year's Party</title>
-			<description><p>A two-part limited-time event for the Holiday season.The Delibird's Gift Swap event runs from 11th December 2026 to 10th January 2027, bringing some festive flare to Pokopia. And it's a two-parter.Just like previous limited-time events in Pokopia, you meet your new Pokémon (this time Delibird) outside of a Pokémon Center, who's looking for White Gift Boxes and Red Gift Boxes which you can exchange for furniture and items to create some new habitats.Read the full article on nintendolife.com</p><br><br><div style='background-color: #f8f9fa; border-left: 4px solid #0073aa; padding: 12px 16px; margin: 15px 0;'><p style='margin: 0; font-weight: bold;'>📖 Vuoi approfondire questa notizia?</p><p style='margin: 5px 0 0 0;'>Leggi l'articolo integrale e tutti i dettagli direttamente sul sito di origine: <a href='https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide' target='_blank' rel='noopener noreferrer'><strong>Continua la lettura su Nintendo Life &amp;raquo;</strong></a></p></div><br><hr><p><small><strong>Trasparenza e rispetto delle fonti (AGCOM):</strong> Contenuto sintetizzato e tradotto automaticamente per la community italiana a scopo informativo. Fonte originale: <a href='https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide' target='_blank' rel='noopener'>https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide</a>.</small></p></description>
-			<guid isPermaLink="false">https://www.nintendolife.com/#article-209940</guid>
-			<link>https://www.nintendolife.com/guides/pokemon-pokopia-delibirds-gift-swap-event-guide</link>
-			<ns1:thumbnail url="https://images.nintendolife.com/dc2745e1b0a27/small.jpg" />
-			<ns1:content url="https://images.nintendolife.com/dc2745e1b0a27/large.jpg" medium="image" type="image/jpeg" />
 		</item>
 	</channel>
 </rss>
